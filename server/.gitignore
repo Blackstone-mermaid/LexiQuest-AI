@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pyo
+.env
+venv/
+.venv/
+model_cache/
+lexiquest.db
+*.db
+.pytest_cache/
+htmlcov/
+.coverage
+dist/
+build/
+*.egg-info/
